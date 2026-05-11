@@ -1,0 +1,18 @@
+
+Mobile
+Performance score: 83
+| Metric | Value | Score |
+|---|---:|---:|
+| FCP | 3.3 s | 39 |
+| LCP | 3.5 s | 62 |
+| CLS | 0 | 100 |
+| TBT | 0 ms | 100 |
+
+Desktop
+Performance score: 99
+| Metric | Value | Score |
+|---|---:|---:|
+| FCP | 0.8 s | 95 |
+| LCP | 0.8 s | 97 |
+| CLS | 0 | 100 |
+| TBT | 0 ms | 100 |
